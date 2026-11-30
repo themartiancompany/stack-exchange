@@ -23,12 +23,42 @@
 
 # Stack Overflow censorship and targeted Q&As
 
-This repository contains questions or answers
+This repository contains some questions or answers
 I have published on Stack Exchange or Stack
-Overflow which have been deleted by mobs.
+Overflow which have been deleted or may be
+deleted by the mobs who control the platform.
+
+# Deleted questions
+
+I do not like the idea of mobs being free
+to act as mobs so I will gather in here
+all the reasonable questions those savages
+delete so everybody can know they should
+do like me and avoid Stack Exchange altogether.
+
+I want to highlight they have deleted questions
+on how to cure cancer and how to edit DNA.
+They are just sad clowns.
 
 - [How to get real size (not the "apparent" one, according to GNU du) of a file using Node.js?](
     stat-lstat.md)
+
+- [Does anything similar to a live DNA editor exist?](
+    dna-editor.md)
+
+- [Is there a good cheap cancer destroyer for around or less than $100?](
+    cancer-destroyer.md)
+
+# Questions which will probably be deleted
+
+On Stack Overflow one can massively downvote questions
+after years and delete them. Here are some
+Q&As which contain useful information and so
+they will probably be deleted by the mobs who
+control the platform.
+
+- [What program can parse the output of Android Debug Bridge's `dumpsys activity activities` into JSON?](
+    activities-info.md)
 
 ## Installation
 

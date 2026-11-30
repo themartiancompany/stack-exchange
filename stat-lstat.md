@@ -21,7 +21,7 @@
 [comment]: <> (General Public License along with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# 
+# How to get real size (not the "apparent" one, according to GNU du) of a file using Node.js? 
 
 I've just written a
 [`du` function](
