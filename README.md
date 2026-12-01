@@ -53,6 +53,10 @@ Many which have been posted on Stack Overflow
 have been deleted without any reason or comment,
 just downvote and then delete.
 
+As you can read it's so many Q&As these savages
+have deleted. To state this is not censorship
+is ridiculous.
+
 It's just so sad.
 
 - [How to get real size (not the "apparent" one, according to GNU du) of a file using Node.js?](
@@ -84,6 +88,12 @@ It's just so sad.
 
 - [How do I run a command with a repeated flag argument built from values in a file?](
     option-values-file.md)
+
+- [Is it true that on Android any installed closed source application can make your device part of a botnet without any user prompt?](
+    android-allows-botnets.md)
+
+- [Is it correct to say that up to Android 13 all applications could get enabled the equivalent of their systemd user unit at runtime?](
+    android-apps-can-auto-start-without-permission.md)
 
 # Questions which will probably be deleted
 
