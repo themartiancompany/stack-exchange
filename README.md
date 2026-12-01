@@ -95,6 +95,10 @@ It's just so sad.
 - [Is it correct to say that up to Android 13 all applications could get enabled the equivalent of their systemd user unit at runtime?](
     android-apps-can-auto-start-without-permission.md)
 
+- [Is there a reliable way to block applications from auto-enabling their user service unit at login on Android <=13?](
+    deny-android-apps-auto-start.md)
+
+
 # Questions which will probably be deleted
 
 On Stack Overflow one can massively downvote questions

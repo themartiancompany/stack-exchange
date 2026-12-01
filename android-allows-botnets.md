@@ -73,9 +73,10 @@ to when you kill the process.
 
 The only serious mitigation is to block internet access and deny
 auto-start at system level. For the first one needs root access,
-for the second one needs the custom permission set up by LineageOS
-or a program able to insert that permission into an existing
-Android system.
+for the second one needs the custom `BOOT_COMPLETED` permission
+set up by LineageOS or a
+[program able to insert that permission into an existing Android system](
+  deny-android-apps-auto-start.md).
 
 Unfortunately for some unknown reason what you read above
 can't be written on Stack Exchange or Stack Overflow.
