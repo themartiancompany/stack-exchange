@@ -101,7 +101,6 @@ It's just so sad.
 - [How to show keyboard using ADB command?](
     android-show-keyboard.md)
 
-
 # Questions which will probably be deleted
 
 On Stack Overflow one can massively downvote questions
