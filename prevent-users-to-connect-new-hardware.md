@@ -21,7 +21,7 @@
 [comment]: <> (General Public License along with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Is there a good cheap cancer destroyer for around or less than $100?
+# How to prevent user access to devices connected after boot? (*boot-time devices only* security setting)
 
 How to make so desktop environments users can't establish any new system
 connection to any device except for those established at boot time?
