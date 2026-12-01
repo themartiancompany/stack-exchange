@@ -98,6 +98,9 @@ It's just so sad.
 - [Is there a reliable way to block applications from auto-enabling their user service unit at login on Android <=13?](
     deny-android-apps-auto-start.md)
 
+- [How to show keyboard using ADB command?](
+    android-show-keyboard.md)
+
 
 # Questions which will probably be deleted
 
