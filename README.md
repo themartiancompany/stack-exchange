@@ -135,10 +135,18 @@ is not monitored.
 - [Do Github rules allow one to connect via SSH to their continuous integration machines?](
     github-ssh.md)
 
+- [Dynamically display text on a remote Android (TV) display](
+    android-tv-msg-receiver.md)
+
+- [Is it possible to use the magnet URI scheme in PKGBUILDs?](
+    magnet-pkgbuilds.md)
+
+
 ## Installation
 
 The Q&As in this source repo
-can be installed from source using GNU Make.
+can be installed on your computer
+directly using GNU Make.
 
 ```bash
 make \
@@ -150,7 +158,7 @@ on the the uncensorable
 [Ur](
   https://github.com/themartiancompany/ur)
 user repository and application store as
-`stack-overflow`.
+`stack-exchange`.
 The Q&As are published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
@@ -160,14 +168,14 @@ To install it from there just type
 
 ```bash
 ur \
-  stack-overflow
+  stack-exchange
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[stack-overflow-ur](
-  https://github.com/themartiancompany/stack-overflow-ur).
+[stack-exchange-ur](
+  https://github.com/themartiancompany/stack-exchange-ur).
 
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
