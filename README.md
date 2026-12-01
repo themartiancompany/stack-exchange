@@ -82,6 +82,8 @@ It's just so sad.
 - [Does AOSP have a hard-coded specific need for the root user not to have a password in `/etc/passwd`?](
     aosp-passwd.md)
 
+- [How do I run a command with a repeated flag argument built from values in a file?](
+    option-values-file.md)
 
 # Questions which will probably be deleted
 
@@ -90,6 +92,9 @@ after years and delete them. Here are some
 Q&As which contain useful information and so
 they will probably be deleted by the mobs who
 control the platform.
+
+- [Is there an app store from which applications can't be taken down by anybody, not even by myself?](
+    ur.md)
 
 - [What program can parse the output of Android Debug Bridge's `dumpsys activity activities` into JSON?](
     activities-info.md)
