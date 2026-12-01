@@ -97,6 +97,9 @@ control the platform.
 - [How do I request a user prompt corresponding to a permission for an app?](
     permission-request.md)
 
+- [Is there an Android shell program to switch to any open application according to some criteria?](
+     wm-focus.md)
+
 ## Installation
 
 The Q&As in this source repo
