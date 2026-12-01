@@ -57,6 +57,9 @@ As you can read it's so many Q&As these savages
 have deleted. To state this is not censorship
 is ridiculous.
 
+Some questions are about security and I personally
+think having closing them is more or less criminal.
+
 It's just so sad.
 
 - [How to get real size (not the "apparent" one, according to GNU du) of a file using Node.js?](
@@ -101,13 +104,18 @@ It's just so sad.
 - [How to show keyboard using ADB command?](
     android-show-keyboard.md)
 
+- [How to prevent user access to devices connected after boot? (*boot-time devices only* security setting)](
+    prevent-users-to-connect-new-hardware.md)
+
 # Questions which will probably be deleted
 
 On Stack Overflow one can massively downvote questions
 after years and delete them. Here are some
 Q&As which contain useful information and so
-they will probably be deleted by the mobs who
-control the platform.
+they've been heavily downvoted so it will easier
+for the mobs who control the platform to delete them
+when the Q&A is not visited frequently anymore or
+is not monitored.
 
 - [Is there an app store from which applications can't be taken down by anybody, not even by myself?](
     ur.md)
@@ -123,6 +131,9 @@ control the platform.
 
 - [Is there a program which returns the output of `dumpsys window windows` as a JSON?](
     windows-info.md)
+
+- [Do Github rules allow one to connect via SSH to their continuous integration machines?](
+    github-ssh.md)
 
 ## Installation
 
