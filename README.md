@@ -28,6 +28,10 @@ I have published on Stack Exchange or Stack
 Overflow which have been deleted or may be
 deleted by the mobs who control the platform.
 
+If you want to edit the Q&A (answer them
+or edit them) send a merge request to
+this repository or contact me.
+
 # Deleted questions
 
 I do not like the idea of mobs being free
@@ -38,7 +42,18 @@ do like me and avoid Stack Exchange altogether.
 
 I want to highlight they have deleted questions
 on how to cure cancer and how to edit DNA.
+
 They are just sad clowns.
+
+For many Q&As the official reason for deleting them
+has been they hadn't been posted in the correct
+section.
+
+Many which have been posted on Stack Overflow
+have been deleted without any reason or comment,
+just downvote and then delete.
+
+It's just so sad.
 
 - [How to get real size (not the "apparent" one, according to GNU du) of a file using Node.js?](
     stat-lstat.md)
@@ -48,6 +63,25 @@ They are just sad clowns.
 
 - [Is there a good cheap cancer destroyer for around or less than $100?](
     cancer-destroyer.md)
+
+- [How do I build an Android application on device using an universal recipe (`PKGBUILD`)?](
+    build-app-on-device.md)
+
+- [How do I retrieve information about the currently focused window on Android?](
+    activity-focused-info.md)
+
+- [Who do you refer to when you get a crowd of people downvoting your questions without telling you anything?](
+    how-to-report.md)
+
+- [How do I make appear an overlay using Termux UI Bash bindings?](
+    termux-gui-bash-overlay.md)
+
+- [How do I easily generate an empty APK which I can install to generate a new user when I run useradd?](
+    empty-apk.md)
+
+- [Does AOSP have a hard-coded specific need for the root user not to have a password in `/etc/passwd`?](
+    aosp-passwd.md)
+
 
 # Questions which will probably be deleted
 
@@ -59,6 +93,9 @@ control the platform.
 
 - [What program can parse the output of Android Debug Bridge's `dumpsys activity activities` into JSON?](
     activities-info.md)
+
+- [How do I request a user prompt corresponding to a permission for an app?](
+    permission-request.md)
 
 ## Installation
 
