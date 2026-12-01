@@ -105,6 +105,9 @@ control the platform.
 - [Is there an Android shell program to switch to any open application according to some criteria?](
      wm-focus.md)
 
+- [Is there a program which returns the output of `dumpsys window windows` as a JSON?](
+    windows-info.md)
+
 ## Installation
 
 The Q&As in this source repo
