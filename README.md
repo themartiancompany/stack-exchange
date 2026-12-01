@@ -21,12 +21,15 @@
 [comment]: <> (General Public License along with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Stack Overflow censorship and targeted Q&As
+# Stack Exchange/Overflow censorship and targeted Q&As
 
 This repository contains some questions or answers
 I have published on Stack Exchange or Stack
 Overflow which have been deleted or may be
 deleted by the mobs who control the platform.
+
+As of the commit you're reading, this list is
+not complete.
 
 If you want to edit the Q&A (answer them
 or edit them) send a merge request to
